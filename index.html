@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Media Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Top Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-left">
+            <div class="logo">SocialHub</div>
+        </div>
+        <div class="nav-center">
+            <input type="text" class="search-box" placeholder="Search...">
+        </div>
+        <div class="nav-right">
+            <img src="https://i.pravatar.cc/40?img=12" alt="User Avatar" class="user-avatar-small">
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="main-container">
+        <!-- Left Sidebar -->
+        <aside class="sidebar-left">
+            <ul class="menu">
+                <li class="menu-item active">
+                    <span class="icon">🏠</span>
+                    <span>Home</span>
+                </li>
+                <li class="menu-item">
+                    <span class="icon">👤</span>
+                    <span>Profile</span>
+                </li>
+                <li class="menu-item">
+                    <span class="icon">💬</span>
+                    <span>Messages</span>
+                </li>
+                <li class="menu-item">
+                    <span class="icon">🔔</span>
+                    <span>Notifications</span>
+                </li>
+                <li class="menu-item">
+                    <span class="icon">⚙️</span>
+                    <span>Settings</span>
+                </li>
+            </ul>
+        </aside>
+
+        <!-- Center Feed -->
+        <main class="feed">
+            <!-- Profile Section -->
+            <div class="profile-card">
+                <div class="cover-photo">
+                    <img src="https://picsum.photos/800/200?random=1" alt="Cover Photo">
+                </div>
+                <div class="profile-info">
+                    <img src="https://i.pravatar.cc/100?img=12" alt="Avatar" class="profile-avatar">
+                    <h2 class="profile-name">John Doe</h2>
+                    <p class="profile-bio">Web Developer | Coffee Lover | Travel Enthusiast | Building amazing things one line of code at a time ☕💻</p>
+                </div>
+            </div>
+
+            <!-- Create Post -->
+            <div class="create-post">
+                <div class="create-post-input">
+                    <img src="https://i.pravatar.cc/40?img=12" alt="Avatar" class="avatar-small">
+                    <input type="text" placeholder="What's on your mind, John?">
+                </div>
+                <div class="create-post-actions">
+                    <button class="action-btn">📷 Photo</button>
+                    <button class="action-btn">😊 Feeling</button>
+                    <button class="post-btn">Post</button>
+                </div>
+            </div>
+
+            <!-- Post 1 -->
+            <article class="post">
+                <div class="post-header">
+                    <img src="https://i.pravatar.cc/50?img=33" alt="User Avatar" class="post-avatar">
+                    <div class="post-user-info">
+                        <h3 class="post-username">Sarah Wilson</h3>
+                        <span class="post-time">2 hours ago</span>
+                    </div>
+                </div>
+                <div class="post-content">
+                    <p>Just finished an amazing hike in the mountains! The view was absolutely breathtaking. Nature never fails to amaze me 🏔️✨ #hiking #nature #adventure</p>
+                    <img src="https://picsum.photos/600/400?random=2" alt="Post Image" class="post-image">
+                </div>
+                <div class="post-stats">
+                    <span class="likes-count">👍 124 likes</span>
+                    <span class="comments-count">💬 23 comments</span>
+                </div>
+                <div class="post-actions">
+                    <button class="post-action-btn like-btn">
+                        <span>👍</span>
+                        <span>Like</span>
+                    </button>
+                    <button class="post-action-btn comment-btn">
+                        <span>💬</span>
+                        <span>Comment</span>
+                    </button>
+                    <button class="post-action-btn share-btn">
+                        <span>🔄</span>
+                        <span>Share</span>
+                    </button>
+                </div>
+            </article>
+
+            <!-- Post 2 -->
+            <article class="post">
+                <div class="post-header">
+                    <img src="https://i.pravatar.cc/50?img=47" alt="User Avatar" class="post-avatar">
+                    <div class="post-user-info">
+                        <h3 class="post-username">Mike Chen</h3>
+                        <span class="post-time">5 hours ago</span>
+                    </div>
+                </div>
+                <div class="post-content">
+                    <p>Excited to announce that I just launched my new portfolio website! Check it out and let me know what you think. Built with modern technologies and a lot of coffee ☕🚀</p>
+                </div>
+                <div class="post-stats">
+                    <span class="likes-count">👍 89 likes</span>
+                    <span class="comments-count">💬 15 comments</span>
+                </div>
+                <div class="post-actions">
+                    <button class="post-action-btn like-btn">
+                        <span>👍</span>
+                        <span>Like</span>
+                    </button>
+                    <button class="post-action-btn comment-btn">
+                        <span>💬</span>
+                        <span>Comment</span>
+                    </button>
+                    <button class="post-action-btn share-btn">
+                        <span>🔄</span>
+                        <span>Share</span>
+                    </button>
+                </div>
+            </article>
+
+            <!-- Post 3 -->
+            <article class="post">
+                <div class="post-header">
+                    <img src="https://i.pravatar.cc/50?img=21" alt="User Avatar" class="post-avatar">
+                    <div class="post-user-info">
+                        <h3 class="post-username">Emma Rodriguez</h3>
+                        <span class="post-time">Yesterday at 3:45 PM</span>
+                    </div>
+                </div>
+                <div class="post-content">
+                    <p>Homemade pasta night! 🍝 Tried a new recipe and it turned out perfect. Cooking is such a therapeutic hobby.</p>
+                    <img src="https://picsum.photos/600/400?random=3" alt="Post Image" class="post-image">
+                </div>
+                <div class="post-stats">
+                    <span class="likes-count">👍 256 likes</span>
+                    <span class="comments-count">💬 42 comments</span>
+                </div>
+                <div class="post-actions">
+                    <button class="post-action-btn like-btn">
+                        <span>👍</span>
+                        <span>Like</span>
+                    </button>
+                    <button class="post-action-btn comment-btn">
+                        <span>💬</span>
+                        <span>Comment</span>
+                    </button>
+                    <button class="post-action-btn share-btn">
+                        <span>🔄</span>
+                        <span>Share</span>
+                    </button>
+                </div>
+            </article>
+        </main>
+
+        <!-- Right Sidebar -->
+        <aside class="sidebar-right">
+            <div class="suggestions-card">
+                <h3 class="section-title">Suggestions For You</h3>
+                
+                <div class="suggestion-item">
+                    <img src="https://i.pravatar.cc/50?img=59" alt="User" class="suggestion-avatar">
+                    <div class="suggestion-info">
+                        <h4 class="suggestion-name">Alex Thompson</h4>
+                        <span class="suggestion-mutual">12 mutual friends</span>
+                    </div>
+                    <button class="follow-btn">Follow</button>
+                </div>
+
+                <div class="suggestion-item">
+                    <img src="https://i.pravatar.cc/50?img=32" alt="User" class="suggestion-avatar">
+                    <div class="suggestion-info">
+                        <h4 class="suggestion-name">Lisa Park</h4>
+                        <span class="suggestion-mutual">8 mutual friends</span>
+                    </div>
+                    <button class="follow-btn">Follow</button>
+                </div>
+
+                <div class="suggestion-item">
+                    <img src="https://i.pravatar.cc/50?img=11" alt="User" class="suggestion-avatar">
+                    <div class="suggestion-info">
+                        <h4 class="suggestion-name">David Kim</h4>
+                        <span class="suggestion-mutual">5 mutual friends</span>
+                    </div>
+                    <button class="follow-btn">Follow</button>
+                </div>
+            </div>
+
+            <div class="trending-card">
+                <h3 class="section-title">Trending Topics</h3>
+                
+                <div class="trending-item">
+                    <span class="trending-category">Technology</span>
+                    <h4 class="trending-topic">#AIRevolution</h4>
+                    <span class="trending-posts">25.4K posts</span>
+                </div>
+
+                <div class="trending-item">
+                    <span class="trending-category">Sports</span>
+                    <h4 class="trending-topic">#WorldCup2024</h4>
+                    <span class="trending-posts">18.2K posts</span>
+                </div>
+
+                <div class="trending-item">
+                    <span class="trending-category">Entertainment</span>
+                    <h4 class="trending-topic">#NewMovieRelease</h4>
+                    <span class="trending-posts">12.8K posts</span>
+                </div>
+
+                <div class="trending-item">
+                    <span class="trending-category">Lifestyle</span>
+                    <h4 class="trending-topic">#HealthyLiving</h4>
+                    <span class="trending-posts">9.5K posts</span>
+                </div>
+            </div>
+        </aside>
+    </div>
+</body>
+</html>

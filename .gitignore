@@ -1,0 +1,81 @@
+```
+# Dependencies
+node_modules/
+social-media-platform/backend/node_modules/
+social-media-platform/frontend/node_modules/
+
+# Python related
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.ENV
+.ENV.local
+
+# Build outputs
+dist/
+build/
+target/
+*.min.js
+*.min.css
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment specific
+.env
+.env.local
+.env.*
+!.env.example
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+coverage/
+*.coverage
+htmlcov/
+
+# Temporary files
+*.tmp
+temp/
+tmp/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Authentication and security
+id_rsa
+id_rsa.pub
+
+# Package manager cache
+.npm/
+.yarn/
+.pnp/
+.pnp.js
+
+# Backend specific
+social-media-platform/backend/dist/
+social-media-platform/backend/build/
+
+# Frontend specific
+social-media-platform/frontend/dist/
+social-media-platform/frontend/build/
+```
